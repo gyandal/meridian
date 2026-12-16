@@ -10,6 +10,6 @@
     <ProjectReference Include="../Meridian.Sources.Sql/Meridian.Sources.Sql.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="ClickHouse.Driver" Version="1.5.0" />
+    <PackageReference Include="ClickHouse.Driver" Version="1.7.0" />
   </ItemGroup>
 </Project>
